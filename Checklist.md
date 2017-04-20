@@ -1,5 +1,3 @@
-# Checklist
-
 + [ ] [Homepage](https://golang.org/doc)
 + [ ] [Documentation](https://golang.org/doc/)
 + [ ] [Getting Started](https://golang.org/doc/install)
